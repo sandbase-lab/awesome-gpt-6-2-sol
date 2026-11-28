@@ -2,14 +2,14 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-20 GPT-6.2 Sol videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Sol on SandBase Lab. New to prompting GPT-6.2 Sol? Start with the [prompt guide](prompt-guide.md).
+21 GPT-6.2 Sol videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Sol on SandBase Lab. New to prompting GPT-6.2 Sol? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (6)
 - [Motion graphics](#motion-graphics) (1)
 - [Games](#game) (1)
-- [Tests & comparisons](#comparison) (12)
+- [Tests & comparisons](#comparison) (13)
 
 <a id="3d-scene"></a>
 
@@ -368,4 +368,16 @@ Where does your repo tell people to put the key?
 Repost this now, because the leak is in the error text, not in .env.
 
 Follow for agent tests we run ourselves.
+```
+
+### Four models generating a dog on a jetski
+
+[@TimofeyBara](https://x.com/TimofeyBara/status/2126381622144450948) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126381622144450948/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126381622144450948?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-sol&utm_content=prompt-index)
+
+```text
+👀 Claude Opus 5.5 vs GPT-6.2 Sol vs Kimi K3 vs Gemini Neon 4
+
+Prompt: html of a dog on a jetski 🛥️
+
+kimi k3 couldn't even finish the task..
 ```

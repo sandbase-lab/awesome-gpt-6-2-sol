@@ -539,7 +539,7 @@
   "durationMs": 61881,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2119673965576655211/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2119673965576655211/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2119673965576655211"
  },
@@ -900,7 +900,7 @@
   "durationMs": 35510,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2120490910278418869/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2120490910278418869/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2120490910278418869"
  },
@@ -2484,5 +2484,114 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126036406372082082/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126036406372082082"
+ },
+ {
+  "id": "2126259701725966728",
+  "title": "Pixel art mech pilots defending their city",
+  "title_zh": "像素风格机甲保卫城市小游戏",
+  "category": "game",
+  "author": {
+   "handle": "youcanplay10876",
+   "name": "Grindogame"
+  },
+  "postUrl": "https://x.com/youcanplay10876/status/2126259701725966728",
+  "createdAt": "2026-11-27T10:19:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126259701725966728/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126259701725966728/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126259701725966728"
+ },
+ {
+  "id": "2126381622144450948",
+  "title": "Four models generating a dog on a jetski",
+  "title_zh": "四款模型生成水上摩托小狗效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "TimofeyBara",
+   "name": "Timo"
+  },
+  "postUrl": "https://x.com/TimofeyBara/status/2126381622144450948",
+  "createdAt": "2026-11-27T18:24:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126381622144450948/video.mp4",
+  "promptShared": true,
+  "promptText": "👀 Claude Opus 5.5 vs GPT-6.2 Sol vs Kimi K3 vs Gemini Neon 4\n\nPrompt: html of a dog on a jetski 🛥️\n\nkimi k3 couldn't even finish the task..",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126381622144450948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126381622144450948"
+ },
+ {
+  "id": "2126586631813763540",
+  "title": "Frame by frame shadow puppet martial arts fight",
+  "title_zh": "逐帧绘制的皮影武打动作动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "ShanHasAnIdea",
+   "name": "闪个念头"
+  },
+  "postUrl": "https://x.com/ShanHasAnIdea/status/2126586631813763540",
+  "createdAt": "2026-11-28T07:58:57.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126586631813763540/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126586631813763540/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126586631813763540"
+ },
+ {
+  "id": "2126699284393537830",
+  "title": "Realtime browser demonstration using Three.js and WebGPU",
+  "title_zh": "基于 Three.js 和 WebGPU 的浏览器实机演示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Dav338876",
+   "name": "小梦梦"
+  },
+  "postUrl": "https://x.com/Dav338876/status/2126699284393537830",
+  "createdAt": "2026-11-28T15:26:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126699284393537830/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126699284393537830/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126699284393537830"
+ },
+ {
+  "id": "2126703226888257699",
+  "title": "Realtime demonstration built with pure HTML code",
+  "title_zh": "纯 HTML 代码构建的实机演示",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Dav338876",
+   "name": "小梦梦"
+  },
+  "postUrl": "https://x.com/Dav338876/status/2126703226888257699",
+  "createdAt": "2026-11-28T15:42:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126703226888257699/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126703226888257699/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126703226888257699"
+ },
+ {
+  "id": "2126769566168609138",
+  "title": "Comparing retirement planning between Claude and ChatGPT",
+  "title_zh": "Claude 与 ChatGPT 退休规划方案对比",
+  "category": "comparison",
+  "author": {
+   "handle": "lateascent",
+   "name": "Lateascent"
+  },
+  "postUrl": "https://x.com/lateascent/status/2126769566168609138",
+  "createdAt": "2026-11-28T20:05:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126769566168609138/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2126769566168609138/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2126769566168609138"
  }
 ]
