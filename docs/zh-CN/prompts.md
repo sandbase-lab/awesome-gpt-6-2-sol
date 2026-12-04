@@ -2,13 +2,14 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 23 条 GPT-6.2 Sol 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GPT-6.2 Sol 一键 **复刻**。第一次写 GPT-6.2 Sol 提示词？先看 [提示词写法](prompt-guide.md)。
+共 24 条 GPT-6.2 Sol 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GPT-6.2 Sol 一键 **复刻**。第一次写 GPT-6.2 Sol 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (7)
 - [动效](#motion-graphics) (2)
 - [游戏](#game) (1)
+- [产品界面](#ui-demo) (1)
 - [测试对比](#comparison) (13)
 
 <a id="3d-scene"></a>
@@ -301,6 +302,28 @@ Not GTA footage - all three games were generated in code.
 Which city wins?
 
 Full prompt in the reply ↓
+```
+
+<a id="ui-demo"></a>
+
+## 产品界面
+
+### 带有动画进度环的专注计时器应用
+
+[@aitoolboxnews](https://x.com/aitoolboxnews/status/2128242566361739318) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128242566361739318/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128242566361739318?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-sol&utm_content=prompt-index)
+
+```text
+one prompt in Codex CLI built this full focus app as a single HTML file
+
+no follow-ups, no hand edits, model gpt-6.2-sol
+
+→ 25/5 focus timer with an animated progress ring
+→ task list that pins your current focus task above the timer
+→ space to start/pause, r to reset
+→ sessions and focus minutes saved in localStorage
+→ no libraries, 376 lines
+
+full prompt below ↓ paste it and build your own
 ```
 
 <a id="comparison"></a>

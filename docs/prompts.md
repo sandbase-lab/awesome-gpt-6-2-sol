@@ -2,13 +2,14 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-23 GPT-6.2 Sol videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Sol on SandBase Lab. New to prompting GPT-6.2 Sol? Start with the [prompt guide](prompt-guide.md).
+24 GPT-6.2 Sol videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Sol on SandBase Lab. New to prompting GPT-6.2 Sol? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (7)
 - [Motion graphics](#motion-graphics) (2)
 - [Games](#game) (1)
+- [Product UI](#ui-demo) (1)
 - [Tests & comparisons](#comparison) (13)
 
 <a id="3d-scene"></a>
@@ -301,6 +302,28 @@ Not GTA footage - all three games were generated in code.
 Which city wins?
 
 Full prompt in the reply ↓
+```
+
+<a id="ui-demo"></a>
+
+## Product UI
+
+### Focus timer app with animated progress ring
+
+[@aitoolboxnews](https://x.com/aitoolboxnews/status/2128242566361739318) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128242566361739318/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128242566361739318?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-sol&utm_content=prompt-index)
+
+```text
+one prompt in Codex CLI built this full focus app as a single HTML file
+
+no follow-ups, no hand edits, model gpt-6.2-sol
+
+→ 25/5 focus timer with an animated progress ring
+→ task list that pins your current focus task above the timer
+→ space to start/pause, r to reset
+→ sessions and focus minutes saved in localStorage
+→ no libraries, 376 lines
+
+full prompt below ↓ paste it and build your own
 ```
 
 <a id="comparison"></a>

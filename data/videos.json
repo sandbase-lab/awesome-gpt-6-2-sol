@@ -1154,7 +1154,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2122771021828948464/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2122771021828948464/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2122771021828948464"
  },
@@ -2408,7 +2408,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2125965150515560830/video.mp4",
   "promptShared": false,
-  "featured": 5,
+  "featured": 6,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2125965150515560830/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2125965150515560830"
  },
@@ -2991,5 +2991,168 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128182542671270024/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128182542671270024"
+ },
+ {
+  "id": "2128242566361739318",
+  "title": "Focus timer app with animated progress ring",
+  "title_zh": "带有动画进度环的专注计时器应用",
+  "category": "ui-demo",
+  "author": {
+   "handle": "aitoolboxnews",
+   "name": "AI Toolbox"
+  },
+  "postUrl": "https://x.com/aitoolboxnews/status/2128242566361739318",
+  "createdAt": "2026-12-02T21:39:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128242566361739318/video.mp4",
+  "promptShared": true,
+  "promptText": "one prompt in Codex CLI built this full focus app as a single HTML file\n\nno follow-ups, no hand edits, model gpt-6.2-sol\n\n→ 25/5 focus timer with an animated progress ring\n→ task list that pins your current focus task above the timer\n→ space to start/pause, r to reset\n→ sessions and focus minutes saved in localStorage\n→ no libraries, 376 lines\n\nfull prompt below ↓ paste it and build your own",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128242566361739318/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128242566361739318"
+ },
+ {
+  "id": "2128322884963827882",
+  "title": "An endless motorcycle game in Three.js",
+  "title_zh": "基于Three.js的无尽摩托车游戏",
+  "category": "game",
+  "author": {
+   "handle": "sonuv_dev",
+   "name": "sou | Ai & Tech"
+  },
+  "postUrl": "https://x.com/sonuv_dev/status/2128322884963827882",
+  "createdAt": "2026-12-03T02:58:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128322884963827882/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128322884963827882/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128322884963827882"
+ },
+ {
+  "id": "2128365928283033831",
+  "title": "Pelican riding a bicycle in space in Three.js",
+  "title_zh": "Three.js太空中骑自行车的鹈鹕",
+  "category": "comparison",
+  "author": {
+   "handle": "jinglian",
+   "name": "前端哥Liam"
+  },
+  "postUrl": "https://x.com/jinglian/status/2128365928283033831",
+  "createdAt": "2026-12-03T05:49:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128365928283033831/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128365928283033831/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128365928283033831"
+ },
+ {
+  "id": "2128394873401381123",
+  "title": "An ASCII spider jumping at the camera",
+  "title_zh": "扑向摄像机的ASCII字符蜘蛛动画",
+  "category": "kinetic-type",
+  "author": {
+   "handle": "itsfazley",
+   "name": "Fazley | AI Lab"
+  },
+  "postUrl": "https://x.com/itsfazley/status/2128394873401381123",
+  "createdAt": "2026-12-03T07:44:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128394873401381123/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128394873401381123/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128394873401381123"
+ },
+ {
+  "id": "2128435532761853996",
+  "title": "A 3D black hole simulation in Three.js",
+  "title_zh": "基于Three.js的3D黑洞模拟",
+  "category": "3d-scene",
+  "author": {
+   "handle": "CodeByNZ",
+   "name": "NZ"
+  },
+  "postUrl": "https://x.com/CodeByNZ/status/2128435532761853996",
+  "createdAt": "2026-12-03T10:25:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128435532761853996/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128435532761853996/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128435532761853996"
+ },
+ {
+  "id": "2128476771846918328",
+  "title": "Swirling smoke and pigment powder simulation",
+  "title_zh": "纯代码实现的烟雾漩涡与颜料粉末",
+  "category": "particles",
+  "author": {
+   "handle": "yoshi_visuals",
+   "name": "Yoshi / よっしぃ"
+  },
+  "postUrl": "https://x.com/yoshi_visuals/status/2128476771846918328",
+  "createdAt": "2026-12-03T13:09:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128476771846918328/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128476771846918328/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128476771846918328"
+ },
+ {
+  "id": "2128498354829037755",
+  "title": "Twelve-hour benchmark of frontier coding models",
+  "title_zh": "前沿代码模型12小时基准测试",
+  "category": "comparison",
+  "author": {
+   "handle": "fomoebka",
+   "name": "fomoebka"
+  },
+  "postUrl": "https://x.com/fomoebka/status/2128498354829037755",
+  "createdAt": "2026-12-03T14:35:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128498354829037755/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128498354829037755/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128498354829037755"
+ },
+ {
+  "id": "2128507277426471251",
+  "title": "A rainy gas station diorama in Blender",
+  "title_zh": "Blender中的雨夜加油站微缩模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "neviannn",
+   "name": "nevian"
+  },
+  "postUrl": "https://x.com/neviannn/status/2128507277426471251",
+  "createdAt": "2026-12-03T15:10:55.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128507277426471251/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128507277426471251/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128507277426471251"
+ },
+ {
+  "id": "2128546415513104433",
+  "title": "Robotic arm drawing a caricature with a pen",
+  "title_zh": "机械臂用画笔绘制漫画肖像",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "DFinsterwalder",
+   "name": "David Finsterwalder | 🇪🇺/acc"
+  },
+  "postUrl": "https://x.com/DFinsterwalder/status/2128546415513104433",
+  "createdAt": "2026-12-03T17:46:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128546415513104433/video.mp4",
+  "promptShared": false,
+  "featured": 5,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128546415513104433/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128546415513104433"
  }
 ]
