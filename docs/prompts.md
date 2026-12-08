@@ -2,15 +2,16 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-24 GPT-6.2 Sol videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Sol on SandBase Lab. New to prompting GPT-6.2 Sol? Start with the [prompt guide](prompt-guide.md).
+27 GPT-6.2 Sol videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Sol on SandBase Lab. New to prompting GPT-6.2 Sol? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (7)
+- [3D scenes](#3d-scene) (8)
 - [Motion graphics](#motion-graphics) (2)
 - [Games](#game) (1)
 - [Product UI](#ui-demo) (1)
-- [Tests & comparisons](#comparison) (13)
+- [Explainers](#explainer) (1)
+- [Tests & comparisons](#comparison) (14)
 
 <a id="3d-scene"></a>
 
@@ -147,6 +148,20 @@ who does what:
 > you: pick the one shot that starts the video
 
 the opening is the trick: it starts so close you don't know it's water. then it pulls back and it's a whole town
+```
+
+### Interactive ASCII Scene in Three.js
+
+[@milo_reed](https://x.com/milo_reed/status/2129150323742982434) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129150323742982434/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129150323742982434?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-sol&utm_content=prompt-index)
+
+```text
+Love this little guy? 
+
+Made this interactive scene using GPT-6.2 Sol + @threejs.
+
+I built it in 3D first, then converted every frame into ASCII characters based on brightness—right down to the glass.
+
+ Prompt below
 ```
 
 <a id="motion-graphics"></a>
@@ -324,6 +339,58 @@ no follow-ups, no hand edits, model gpt-6.2-sol
 → no libraries, 376 lines
 
 full prompt below ↓ paste it and build your own
+```
+
+<a id="explainer"></a>
+
+## Explainers
+
+### 3D Weather Simulator in Three.js
+
+[@DaysHakuba](https://x.com/DaysHakuba/status/2129932252062876126) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129932252062876126/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129932252062876126?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-sol&utm_content=prompt-index)
+
+```text
+#gpt-6.2-sol-max で作る
+小学校5年生理科「天気の変化」の3D気象・天気予想シミュレーター
+
+▷ 「気象衛星ひまわりの平面写真（上からの白黒画像）」と「地上から見上げる空の雲・雨」の空間的断絶の解消
+▷ 「なぜ東京の明日の天気を予想するのに『西（福岡・大阪・大陸）』を見るのか？」の直感的解明
+▷ 「雲の量（快晴・晴れ・くもり）の判定」と地上への影・日差しの変化
+
+#プロンプト
+あなたは小学校理科教育に精通したシニアフロントエンドエンジニア兼3Dグラフィックス・スペシャリストです。
+小学校5年生理科「天気の変化」の単元で、児童が1人1台端末（Chromebook等）を使って「雲の量・形と天気の関係（晴れ・くもり・雨）」「日本列島の上空を西から東へ移動する雲（偏西風）」「気象衛星から見た雲の動きと、地上から見上げた空の天気の連動」「西の空を見て明日の天気を予想する気象予報士体験」を直感的に探究できる、Three.jsを用いた高品質な3D気象・天気予想シミュレーターをHTML/CSS/JavaScript（単一ファイル完結）で作成してください。
+
+【対象】小学校5年生児童
+【技術仕様】
+- Three.js（r128安定版）: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
+- OrbitControls: https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js
+- WebGLRenderer（antialias: true、devicePixelRatio最適化、shadowMap.enabled = true）。
+- 日本列島と東アジア大陸の3D立体地形（プロシージャル標高メッシュ）、海面、立体ボリューム雲（異なる高度・厚みの球体グループ）、地面にリアルな雲の影を落とす太陽光（DirectionalLight）。
+- 外部画像不使用、Three.js標準ジオメトリとCanvasによるプロシージャルテクスチャ（都市名プレート: 福岡・大阪・東京・仙台、方位N・E・S・W）のみで完結。
+
+【3Dモデル・視覚表現】
+1. 3D日本列島・立体気象ステージ:
+   - 西（中国大陸・朝鮮半島・九州・福岡）から中央（関西・大阪）、東（関東・東京・東北・太平洋）まで広がる立体日本列島ジオラマ。
+   - 各都市（福岡・大阪・東京）に立つミニ街モデルとリアルタイム天気看板（晴れ☀️ / くもり☁️ / 雨☔）。
+   - 【偏西風（ジェット気流）ガイド】: 上空を西から東へ向かって流れる半透明の青い風の矢印リボン（ON/OFF可能）。
+   - 【立体的な雲の塊（2タイプ）】:
+     * 薄い白い雲（巻雲など）: 光を多く通し、地上は「晴れ〜薄ぐもり」。
+     * 分厚く背の高い灰色の雨雲（乱層雲・積乱雲）: 下から青い「雨粒パーティクル」をザァーッと降らせ、真下の都市の地面に暗い影を落とす！
+2. 地上観測者・空見上げビュー（同期カメラ）:
+   - 「東京の地上から空を見る」または「大阪の地上から空を見る」ボタンを押すと、その街の地面にカメラが瞬間移動！
+   - 西の空の向こうから分厚い雨雲がだんだん近づいて空を覆い、雨が降り出し、やがて東の空へ抜けて青空に戻るドラマチックな変化を一人称視点で体感！
+3. 気象予報士クイズモード（明日の天気を当てよう！）:
+   - 時間を一時停止し、「いま九州・福岡で雨が降っていて、東京は晴れています。あしたの東京の天気はどうなるかな？」と出題し、児童が予想を選択したあと再生ボタンを押して答え合わせできる機能。
+
+【操作ロジック＆UI/UX】
+- ヘッダー: タイトル「雲は西から東へ！3Dお天気＆気象予報士ラボ」
+- 右側パネル: 福岡・大阪・東京のリアルタイム天気一覧表（1日目 ➔ 2日目 ➔ 3日目）、選択中の街の上空の雲量（0〜10）メーター。
+- カメラ視点プリセットボタン: 「宇宙・気象衛星ビュー（真上）」「日本列島3D斜め鳥瞰ビュー」「東京の地上から西の空を見上げる」「雨雲の厚み・真横断面ビュー」
+- コントロールパネル:
+  * 時間経過スライダー（1日目 朝 ➔ 2日目 ➔ 3日目 夜）＆「時間をすすめる（自動再生/停止）」ボタン。
+  * 表示トグル: 「偏西風の矢印をみる」ON/OFF、「雲のわりあい（晴れ・くもり・雨）を変える」プリセット、「気象予報士クイズに挑戦」ボタン、「リセット」ボタン。
+- 全テキストふりがな対応、タッチ操作最適化、「まとめ」ポップアップ（「日本の天気はおよそ西から東へ変わる！」「明日の天気を知るには『西の空』を見よう」）。
 ```
 
 <a id="comparison"></a>
@@ -545,4 +612,20 @@ Who reviews the tests your agent is told to make pass?
 
 Repost this now, because "make CI green" is the prompt every team runs.
 Follow for more measured Claude Code vs Codex runs.
+```
+
+### Sunken Bath with Rubber Duck in Three.js
+
+[@likka_ailive](https://x.com/likka_ailive/status/2129787970765128118) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129787970765128118/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129787970765128118?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-sol&utm_content=prompt-index)
+
+```text
+今天换个风格，用暖奶白棚配色，用同一段纯代码 Three.js 提示词考了三家：酒店下沉洞石浴池 + 滴水涟漪 + 奶冻小黄鸭 🛁🐥
+
+先放主力对决（全是单文件离线直出，零外部模型和贴图）：
+▲ 上屏 GPT-6.2-Astra (xhigh)：23m 53s · 43 KB（Codex 订阅）
+▼ 下屏 Gemini 4 Neon (High)：10m 29s · 67 KB（agy Pro 订阅）
+
+一边精工雕细节，一边速度直接砍半。不剧透，单看观感和水波质感你投上面还是下面？👇
+
+（还顺手跑了 GPT-6.2-Sol xhigh，和完整提示词一起放评论区）
 ```

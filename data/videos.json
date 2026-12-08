@@ -2408,7 +2408,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2125965150515560830/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2125965150515560830/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2125965150515560830"
  },
@@ -2643,7 +2643,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127162049340055633/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127162049340055633/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2127162049340055633"
  },
@@ -3018,7 +3018,7 @@
   "category": "game",
   "author": {
    "handle": "sonuv_dev",
-   "name": "sou | Ai & Tech"
+   "name": "sou"
   },
   "postUrl": "https://x.com/sonuv_dev/status/2128322884963827882",
   "createdAt": "2026-12-03T02:58:12.000Z",
@@ -3046,24 +3046,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128365928283033831/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128365928283033831"
- },
- {
-  "id": "2128394873401381123",
-  "title": "An ASCII spider jumping at the camera",
-  "title_zh": "扑向摄像机的ASCII字符蜘蛛动画",
-  "category": "kinetic-type",
-  "author": {
-   "handle": "itsfazley",
-   "name": "Fazley | AI Lab"
-  },
-  "postUrl": "https://x.com/itsfazley/status/2128394873401381123",
-  "createdAt": "2026-12-03T07:44:16.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128394873401381123/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128394873401381123/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128394873401381123"
  },
  {
   "id": "2128435532761853996",
@@ -3097,7 +3079,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128476771846918328/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 5,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128476771846918328/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128476771846918328"
  },
@@ -3151,8 +3133,407 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128546415513104433/video.mp4",
   "promptShared": false,
-  "featured": 5,
+  "featured": 6,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128546415513104433/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128546415513104433"
+ },
+ {
+  "id": "2128711925194465435",
+  "title": "Floating Voxel Island in Three.js Comparison",
+  "title_zh": "Three.js 悬浮体素浮岛生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "sshayahmet",
+   "name": "Serik"
+  },
+  "postUrl": "https://x.com/sshayahmet/status/2128711925194465435",
+  "createdAt": "2026-12-04T04:44:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128711925194465435/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128711925194465435/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128711925194465435"
+ },
+ {
+  "id": "2128804758182113487",
+  "title": "3D plush avatar doll in Three.js",
+  "title_zh": "Three.js 实现的 3D 毛绒公仔头像",
+  "category": "3d-scene",
+  "author": {
+   "handle": "star_flow_ai",
+   "name": "星川 ✨ StarFlow"
+  },
+  "postUrl": "https://x.com/star_flow_ai/status/2128804758182113487",
+  "createdAt": "2026-12-04T10:53:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128804758182113487/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128804758182113487/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128804758182113487"
+ },
+ {
+  "id": "2128822425559203998",
+  "title": "Comparing Four AI Models Building an Engine",
+  "title_zh": "四款 AI 模型生成同个引擎对比",
+  "category": "comparison",
+  "author": {
+   "handle": "kinderlayer",
+   "name": "Kinder"
+  },
+  "postUrl": "https://x.com/kinderlayer/status/2128822425559203998",
+  "createdAt": "2026-12-04T12:03:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128822425559203998/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128822425559203998/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128822425559203998"
+ },
+ {
+  "id": "2128904670387351889",
+  "title": "Everyday Use Comparison of Leading AI Models",
+  "title_zh": "主流 AI 模型日常使用横向对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Intelligence_ai",
+   "name": "Intelligence (DesignArena)"
+  },
+  "postUrl": "https://x.com/Intelligence_ai/status/2128904670387351889",
+  "createdAt": "2026-12-04T17:30:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128904670387351889/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128904670387351889/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128904670387351889"
+ },
+ {
+  "id": "2128937591906943175",
+  "title": "Codex vs Antigravity 3D valley scene test",
+  "title_zh": "Codex 与 Antigravity 3D山谷场景对比测试",
+  "category": "comparison",
+  "author": {
+   "handle": "ZCODER9000",
+   "name": "Zcoder"
+  },
+  "postUrl": "https://x.com/ZCODER9000/status/2128937591906943175",
+  "createdAt": "2026-12-04T19:40:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128937591906943175/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128937591906943175/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2128937591906943175"
+ },
+ {
+  "id": "2129150323742982434",
+  "title": "Interactive ASCII Scene in Three.js",
+  "title_zh": "Three.js 交互式 ASCII 场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "milo_reed",
+   "name": "Milo Reed"
+  },
+  "postUrl": "https://x.com/milo_reed/status/2129150323742982434",
+  "createdAt": "2026-12-05T09:46:09.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129150323742982434/video.mp4",
+  "promptShared": true,
+  "promptText": "Love this little guy? \n\nMade this interactive scene using GPT-6.2 Sol + @threejs.\n\nI built it in 3D first, then converted every frame into ASCII characters based on brightness—right down to the glass.\n\n Prompt below",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129150323742982434/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129150323742982434"
+ },
+ {
+  "id": "2129274375207862303",
+  "title": "3D royal carriage prompt comparison across three models",
+  "title_zh": "三款模型在Three.js皇家马车提示词上的对比",
+  "category": "comparison",
+  "author": {
+   "handle": "srikanthvaluri",
+   "name": "Sree"
+  },
+  "postUrl": "https://x.com/srikanthvaluri/status/2129274375207862303",
+  "createdAt": "2026-12-05T17:59:05.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129274375207862303/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129274375207862303/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129274375207862303"
+ },
+ {
+  "id": "2129337518428393521",
+  "title": "Four models tested on a Three.js prompt",
+  "title_zh": "四款模型在相同 Three.js 提示词下的对比测试",
+  "category": "comparison",
+  "author": {
+   "handle": "srikanthvaluri",
+   "name": "Sree"
+  },
+  "postUrl": "https://x.com/srikanthvaluri/status/2129337518428393521",
+  "createdAt": "2026-12-05T22:10:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129337518428393521/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129337518428393521/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129337518428393521"
+ },
+ {
+  "id": "2129345116481667223",
+  "title": "Animation generated with GPT-6.2 Sol",
+  "title_zh": "使用 GPT-6.2 Sol 生成的动画演示",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "mrakold",
+   "name": "ｍｒａｋｏ く億"
+  },
+  "postUrl": "https://x.com/mrakold/status/2129345116481667223",
+  "createdAt": "2026-12-05T22:40:11.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129345116481667223/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129345116481667223/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129345116481667223"
+ },
+ {
+  "id": "2129377206334058886",
+  "title": "Tiny knight in Blender Cycles and Three.js",
+  "title_zh": "Blender Cycles 与 Three.js 中的小骑士对比",
+  "category": "comparison",
+  "author": {
+   "handle": "sshayahmet",
+   "name": "Serik"
+  },
+  "postUrl": "https://x.com/sshayahmet/status/2129377206334058886",
+  "createdAt": "2026-12-06T00:47:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129377206334058886/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129377206334058886/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129377206334058886"
+ },
+ {
+  "id": "2129447363328745978",
+  "title": "Japanese cherry blossom street in Three.js",
+  "title_zh": "Three.js 生成的日本樱花街景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "aiwith_joe",
+   "name": "AIwithJoe"
+  },
+  "postUrl": "https://x.com/aiwith_joe/status/2129447363328745978",
+  "createdAt": "2026-12-06T05:26:29.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129447363328745978/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129447363328745978/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129447363328745978"
+ },
+ {
+  "id": "2129450764536053923",
+  "title": "Interactive Old Dhaka Three.js diorama",
+  "title_zh": "Three.js交互式达卡老城立体微缩模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "itsfazley",
+   "name": "Fazley | AI Lab"
+  },
+  "postUrl": "https://x.com/itsfazley/status/2129450764536053923",
+  "createdAt": "2026-12-06T05:40:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129450764536053923/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129450764536053923/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129450764536053923"
+ },
+ {
+  "id": "2129637579343745349",
+  "title": "Comparing Mountain Valley Landscapes Across AI Models",
+  "title_zh": "四款 AI 生成山谷景观效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Marlenuii",
+   "name": "Marlen"
+  },
+  "postUrl": "https://x.com/Marlenuii/status/2129637579343745349",
+  "createdAt": "2026-12-06T18:02:20.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129637579343745349/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129637579343745349/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129637579343745349"
+ },
+ {
+  "id": "2129645317280915775",
+  "title": "Gemini 4 Neon vs GPT-6.2 Sol comparison",
+  "title_zh": "Gemini 4 Neon对比GPT-6.2 Sol同提示词效果",
+  "category": "comparison",
+  "author": {
+   "handle": "TimJayas",
+   "name": "Tim Jayas"
+  },
+  "postUrl": "https://x.com/TimJayas/status/2129645317280915775",
+  "createdAt": "2026-12-06T18:33:05.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129645317280915775/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129645317280915775/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129645317280915775"
+ },
+ {
+  "id": "2129663144914284778",
+  "title": "GPT-6.2 Sol vs Claude Opus 5.5 comparison",
+  "title_zh": "GPT-6.2 Sol 与 Claude Opus 5.5 同提示词生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "aimorebou",
+   "name": "Aimore"
+  },
+  "postUrl": "https://x.com/aimorebou/status/2129663144914284778",
+  "createdAt": "2026-12-06T19:43:55.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129663144914284778/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129663144914284778/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129663144914284778"
+ },
+ {
+  "id": "2129787970765128118",
+  "title": "Sunken Bath with Rubber Duck in Three.js",
+  "title_zh": "Three.js 洞石浴池与小黄鸭效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "likka_ailive",
+   "name": "Likka"
+  },
+  "postUrl": "https://x.com/likka_ailive/status/2129787970765128118",
+  "createdAt": "2026-12-07T03:59:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129787970765128118/video.mp4",
+  "promptShared": true,
+  "promptText": "今天换个风格，用暖奶白棚配色，用同一段纯代码 Three.js 提示词考了三家：酒店下沉洞石浴池 + 滴水涟漪 + 奶冻小黄鸭 🛁🐥\n\n先放主力对决（全是单文件离线直出，零外部模型和贴图）：\n▲ 上屏 GPT-6.2-Astra (xhigh)：23m 53s · 43 KB（Codex 订阅）\n▼ 下屏 Gemini 4 Neon (High)：10m 29s · 67 KB（agy Pro 订阅）\n\n一边精工雕细节，一边速度直接砍半。不剧透，单看观感和水波质感你投上面还是下面？👇\n\n（还顺手跑了 GPT-6.2-Sol xhigh，和完整提示词一起放评论区）",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129787970765128118/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129787970765128118"
+ },
+ {
+  "id": "2129813851755704781",
+  "title": "Model comparison across ChatGPT and GPT versions",
+  "title_zh": "ChatGPT-6.3 Sol等多模型横向对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Dav338876",
+   "name": "小梦梦"
+  },
+  "postUrl": "https://x.com/Dav338876/status/2129813851755704781",
+  "createdAt": "2026-12-07T05:42:46.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129813851755704781/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129813851755704781/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129813851755704781"
+ },
+ {
+  "id": "2129919361192263691",
+  "title": "Swamp survival frog hopping game gameplay",
+  "title_zh": "沼泽跳跃青蛙生存游戏玩法演示",
+  "category": "game",
+  "author": {
+   "handle": "kingyjamez",
+   "name": "kingjames"
+  },
+  "postUrl": "https://x.com/kingyjamez/status/2129919361192263691",
+  "createdAt": "2026-12-07T12:42:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129919361192263691/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129919361192263691/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129919361192263691"
+ },
+ {
+  "id": "2129924638092226851",
+  "title": "Parallel drawing with multi-agent AI teams",
+  "title_zh": "多智能体团队并行协同绘图演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "diegocabezas01",
+   "name": "Diego | AI 🚀 - e/acc"
+  },
+  "postUrl": "https://x.com/diegocabezas01/status/2129924638092226851",
+  "createdAt": "2026-12-07T13:03:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129924638092226851/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129924638092226851/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129924638092226851"
+ },
+ {
+  "id": "2129932252062876126",
+  "title": "3D Weather Simulator in Three.js",
+  "title_zh": "Three.js 3D 天气变化模拟器",
+  "category": "explainer",
+  "author": {
+   "handle": "DaysHakuba",
+   "name": "🐬 清水智|GEG Hakuba|Canvassador|FWT|EdTech|"
+  },
+  "postUrl": "https://x.com/DaysHakuba/status/2129932252062876126",
+  "createdAt": "2026-12-07T13:33:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129932252062876126/video.mp4",
+  "promptShared": true,
+  "promptText": "#gpt-6.2-sol-max で作る\n小学校5年生理科「天気の変化」の3D気象・天気予想シミュレーター\n\n▷ 「気象衛星ひまわりの平面写真（上からの白黒画像）」と「地上から見上げる空の雲・雨」の空間的断絶の解消\n▷ 「なぜ東京の明日の天気を予想するのに『西（福岡・大阪・大陸）』を見るのか？」の直感的解明\n▷ 「雲の量（快晴・晴れ・くもり）の判定」と地上への影・日差しの変化\n\n#プロンプト\nあなたは小学校理科教育に精通したシニアフロントエンドエンジニア兼3Dグラフィックス・スペシャリストです。\n小学校5年生理科「天気の変化」の単元で、児童が1人1台端末（Chromebook等）を使って「雲の量・形と天気の関係（晴れ・くもり・雨）」「日本列島の上空を西から東へ移動する雲（偏西風）」「気象衛星から見た雲の動きと、地上から見上げた空の天気の連動」「西の空を見て明日の天気を予想する気象予報士体験」を直感的に探究できる、Three.jsを用いた高品質な3D気象・天気予想シミュレーターをHTML/CSS/JavaScript（単一ファイル完結）で作成してください。\n\n【対象】小学校5年生児童\n【技術仕様】\n- Three.js（r128安定版）: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js\n- OrbitControls: https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js\n- WebGLRenderer（antialias: true、devicePixelRatio最適化、shadowMap.enabled = true）。\n- 日本列島と東アジア大陸の3D立体地形（プロシージャル標高メッシュ）、海面、立体ボリューム雲（異なる高度・厚みの球体グループ）、地面にリアルな雲の影を落とす太陽光（DirectionalLight）。\n- 外部画像不使用、Three.js標準ジオメトリとCanvasによるプロシージャルテクスチャ（都市名プレート: 福岡・大阪・東京・仙台、方位N・E・S・W）のみで完結。\n\n【3Dモデル・視覚表現】\n1. 3D日本列島・立体気象ステージ:\n   - 西（中国大陸・朝鮮半島・九州・福岡）から中央（関西・大阪）、東（関東・東京・東北・太平洋）まで広がる立体日本列島ジオラマ。\n   - 各都市（福岡・大阪・東京）に立つミニ街モデルとリアルタイム天気看板（晴れ☀️ / くもり☁️ / 雨☔）。\n   - 【偏西風（ジェット気流）ガイド】: 上空を西から東へ向かって流れる半透明の青い風の矢印リボン（ON/OFF可能）。\n   - 【立体的な雲の塊（2タイプ）】:\n     * 薄い白い雲（巻雲など）: 光を多く通し、地上は「晴れ〜薄ぐもり」。\n     * 分厚く背の高い灰色の雨雲（乱層雲・積乱雲）: 下から青い「雨粒パーティクル」をザァーッと降らせ、真下の都市の地面に暗い影を落とす！\n2. 地上観測者・空見上げビュー（同期カメラ）:\n   - 「東京の地上から空を見る」または「大阪の地上から空を見る」ボタンを押すと、その街の地面にカメラが瞬間移動！\n   - 西の空の向こうから分厚い雨雲がだんだん近づいて空を覆い、雨が降り出し、やがて東の空へ抜けて青空に戻るドラマチックな変化を一人称視点で体感！\n3. 気象予報士クイズモード（明日の天気を当てよう！）:\n   - 時間を一時停止し、「いま九州・福岡で雨が降っていて、東京は晴れています。あしたの東京の天気はどうなるかな？」と出題し、児童が予想を選択したあと再生ボタンを押して答え合わせできる機能。\n\n【操作ロジック＆UI/UX】\n- ヘッダー: タイトル「雲は西から東へ！3Dお天気＆気象予報士ラボ」\n- 右側パネル: 福岡・大阪・東京のリアルタイム天気一覧表（1日目 ➔ 2日目 ➔ 3日目）、選択中の街の上空の雲量（0〜10）メーター。\n- カメラ視点プリセットボタン: 「宇宙・気象衛星ビュー（真上）」「日本列島3D斜め鳥瞰ビュー」「東京の地上から西の空を見上げる」「雨雲の厚み・真横断面ビュー」\n- コントロールパネル:\n  * 時間経過スライダー（1日目 朝 ➔ 2日目 ➔ 3日目 夜）＆「時間をすすめる（自動再生/停止）」ボタン。\n  * 表示トグル: 「偏西風の矢印をみる」ON/OFF、「雲のわりあい（晴れ・くもり・雨）を変える」プリセット、「気象予報士クイズに挑戦」ボタン、「リセット」ボタン。\n- 全テキストふりがな対応、タッチ操作最適化、「まとめ」ポップアップ（「日本の天気はおよそ西から東へ変わる！」「明日の天気を知るには『西の空』を見よう」）。",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129932252062876126/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2129932252062876126"
+ },
+ {
+  "id": "2130005054837129324",
+  "title": "Interactive Pokémon meadow with move animations",
+  "title_zh": "支持点击施放技能的宝可梦草地交互演示",
+  "category": "game",
+  "author": {
+   "handle": "doe_naps",
+   "name": "Doe"
+  },
+  "postUrl": "https://x.com/doe_naps/status/2130005054837129324",
+  "createdAt": "2026-12-07T18:22:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2130005054837129324/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2130005054837129324/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2130005054837129324"
+ },
+ {
+  "id": "2130342123832791311",
+  "title": "Six models painting an avatar stroke by stroke",
+  "title_zh": "六款模型逐笔绘制头像的画布渲染",
+  "category": "comparison",
+  "author": {
+   "handle": "YunYouJun",
+   "name": "YunYouJun 云游君"
+  },
+  "postUrl": "https://x.com/YunYouJun/status/2130342123832791311",
+  "createdAt": "2026-12-08T16:41:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2130342123832791311/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2130342123832791311/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-sol/2130342123832791311"
  }
 ]
